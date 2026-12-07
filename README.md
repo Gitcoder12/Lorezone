@@ -1,5 +1,29 @@
 # LoreZone
 
+<!-- BOOK-NAV-START -->
+## Contents
+
+| Chapter | Type |
+|---|---|
+| 01 · [Current Features](#current-features) | Chapter |
+| 02 · [Stack](#stack) | Chapter |
+| 03 · [Quick Start with Docker Compose](#quick-start-with-docker-compose) | Chapter |
+| 04 · [Run Services Separately](#run-services-separately) | Chapter |
+| 05 · [1. Database](#1-database) | Section |
+| 06 · [2. Backend](#2-backend) | Section |
+| 07 · [3. Frontend](#3-frontend) | Section |
+| 08 · [API Overview](#api-overview) | Chapter |
+| 09 · [Project Structure](#project-structure) | Chapter |
+| 10 · [Scope and Limitations](#scope-and-limitations) | Chapter |
+| 11 · [License](#license) | Chapter |
+| 12 · [Engineering Audit & Handover — 2026-11-17](#engineering-audit-handover-2026-11-17) | Chapter |
+| 13 · [Confirmed findings](#confirmed-findings) | Section |
+| 14 · [Next actions](#next-actions) | Section |
+<!-- BOOK-NAV-END -->
+
+---
+
+
 **Explore anime and manga across a connected catalogue of titles, people, and franchises.**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
@@ -161,8 +185,3 @@ MIT. See [LICENSE](LICENSE).
 - Following a manga-to-anime adaptation timeline
 - Comparing seasonal and upcoming catalogue entries
 
----
-
-## Repository navigation
-
-[Alphabetical file index](FILE_INDEX.md)
